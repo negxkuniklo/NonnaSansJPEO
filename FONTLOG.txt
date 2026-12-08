@@ -14,6 +14,11 @@ vertical metrics for tighter, balanced line spacing on the web and in UI.
 
 ChangeLog
 
+2026-12-08  Version 1.210
+- Fixed 30 box-drawing glyphs (U+2500..U+252B, including ─ ━ ┌ └ ├ ┤) that were
+  incorrectly rotated 90 degrees in the upstream base font.
+- Rebuilt OTF, TTF, and WOFF2.
+
 2026-12-08  Version 1.200
 - Changed '0' (U+0030) from dotted zero to slashed zero (cleanly unioned contour).
 - Added matching slashed zero to fullwidth '０' (U+FF10).

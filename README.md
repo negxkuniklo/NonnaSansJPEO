@@ -57,7 +57,7 @@ body {
 jsDelivr経由でCSSを直接読み込むことができます。
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Negxkuniklo/NonnaSansJPEO@v1.2.0/NonnaSansJPEO.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Negxkuniklo/NonnaSansJPEO@v1.2.1/NonnaSansJPEO.css">
 ```
 
 ダウンロードは [Releases ページ](https://github.com/Negxkuniklo/NonnaSansJPEO/releases) からも行えます。
