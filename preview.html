@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>NonnaSansJPEO プレビュー</title>
+<link rel="stylesheet" href="./NonnaSansJPEO.css">
+<style>
+  body {
+    font-family: "NonnaSansJPEO", sans-serif;
+    max-width: 960px;
+    margin: 32px auto;
+    padding: 0 20px;
+    color: #222;
+    background: #fafafa;
+  }
+  h1, h2 { font-weight: normal; }
+  .card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  .label {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
+    font-family: sans-serif;
+  }
+  .box-test {
+    display: inline-block;
+    background: #e8f0fe;
+    border: 1px solid #9bbcf7;
+    font-size: 32px;
+    line-height: normal;
+    padding: 0 12px;
+  }
+  .btn-test {
+    display: inline-block;
+    background: #2b59c3;
+    color: #fff;
+    border-radius: 6px;
+    padding: 8px 18px;
+    font-size: 16px;
+    line-height: normal;
+  }
+  .zoom {
+    font-size: 48px;
+    line-height: 1.3;
+  }
+</style>
+</head>
+<body>
+  <h1>NonnaSansJPEO プレビュー</h1>
+
+  <div class="card">
+    <h2>1. 上下余白（line-height: normal）とエスペラント文字</h2>
+    <div class="box-test">あいうえお 漢字 CĈcĉ GĜgĝ HĤhĥ JĴjĵ SŜsŝ UŬuŭ</div>
+  </div>
+
+  <div class="card">
+    <h2>2. 拡大表示（通常の英字との比較）</h2>
+    <div class="zoom">CĈcĉ &nbsp; GĜgĝ &nbsp; HĤhĥ &nbsp; JĴjĵ &nbsp; SŜsŝ &nbsp; UŬuŭ</div>
+  </div>
+
+  <div class="card">
+    <h2>3. Webページでの文章・ボタン表示イメージ</h2>
+    <p style="font-size: 18px;">
+      Eĥoŝanĝo ĉiuĵaŭde! NonnaSansJPEOでĈĉĜĝĤĥĴĵŜŝŬŭを自然に表示します。
+    </p>
+    <span class="btn-test">ボタン表示 ĉĝĥĵŝŭ</span>
+  </div>
+</body>
+</html>

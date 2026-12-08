@@ -1,0 +1,39 @@
+FONTLOG for NonnaSansJPEO
+
+This file provides detailed information on the NonnaSansJPEO Font Software.
+This information should be distributed along with the NonnaSansJPEO fonts and
+any derivative works.
+
+Basic Font Information
+
+NonnaSansJPEO is a modified derivative of Honoka Shin Maru-Gothic (v2.110),
+which itself is derived from Source Han Sans. It adds the Esperanto
+circumflex letters (Ĉ, ĉ, Ĝ, ĝ, Ĥ, ĥ, Ĵ, ĵ, Ŝ, ŝ) matching the rounded
+design of the base font (alongside the existing Ŭ, ŭ), and adjusts the
+vertical metrics for tighter, balanced line spacing on the web and in UI.
+
+ChangeLog
+
+2026-12-08  Version 1.000
+- Derived from Honoka Shin Maru-Gothic (ver.2.110) under SIL OFL 1.1.
+- Added Esperanto glyphs: Ĉ (U+0108), ĉ (U+0109), Ĝ (U+011C), ĝ (U+011D),
+  Ĥ (U+0124), ĥ (U+0125), Ĵ (U+0134), ĵ (U+0135), Ŝ (U+015C), ŝ (U+015D),
+  composed from native base letters and native circumflex diacritics.
+- Retained native Ŭ (U+016C) and ŭ (U+016D).
+- Adjusted vertical metrics (hhea / OS/2 sTypo: 980 / -250 / 0, usWin: 995 / 250)
+  with USE_TYPO_METRICS enabled (1.23 em total line box).
+- Renamed font family and internal identifiers to NonnaSansJPEO.
+- Generated TrueType (TTF) and WOFF2 webfont alongside OpenType (OTF).
+
+Acknowledgements
+
+If you make modifications be sure to add your name (N), email (E),
+web-address (W) and description (D). This list is in alphabetical order.
+
+N: Adobe (Source Han Sans)
+W: http://www.adobe.com/
+D: Original CJK and Latin glyphs (Copyright 2014-2020 Adobe, Reserved Font Name 'Source')
+
+N: HONOKA Project
+W: https://font.gloomy.jp/
+D: Original Honoka Shin Maru-Gothic kana and modified glyphs
