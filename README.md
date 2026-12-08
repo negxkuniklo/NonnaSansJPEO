@@ -9,9 +9,12 @@
 1. **エスペラント12文字をすべて収録**
    * `Ĉ, ĉ, Ĝ, ĝ, Ĥ, ĥ, Ĵ, ĵ, Ŝ, ŝ, Ŭ, ŭ` を収録しています。
    * もとから収録されていた `Ŭ, ŭ` に加え、不足していた10文字を元の丸ゴシックと同じ字形・アクセント記号から合成しているため、他の英字と太さや丸み・文字幅が自然に揃います。
-2. **上下の余白をスッキリ調整**
+3. **紛らわしい英数字を判別しやすく装飾（v1.1〜）**
+   * `0` と `O` の区別のため、数字の `0` の中央に丸いドットを入れました。
+   * `1` と `I` と `l` の区別のため、大文字 `I` に上下の丸み付きセリフを付け、小文字 `l` の右下のカーブ（ハネ）を大きく伸ばしています（`1` は元のまま）。
+4. **上下の余白をスッキリ調整**
    * 元フォントの広い行間設定（`1.50 em`）を、WebやUI・ボタン内で扱いやすい `1.23 em`（`ascent: 980`, `descent: -250`, `lineGap: 0`, `USE_TYPO_METRICS` 有効）に調整しています。
-3. **Webフォント（`.woff2`）・デスクトップ用（`.ttf` / `.otf`）を同梱**
+5. **Webフォント（`.woff2`）・デスクトップ用（`.ttf` / `.otf`）を同梱**
    * ホームページ用の軽量な `NonnaSansJPEO.woff2`、Windows / Microsoft Word 等と相性の良い `NonnaSansJPEO.ttf`（埋め込み制限なし `fsType=0`）、汎用向けの `NonnaSansJPEO.otf` を同梱しています。
 
 ---
@@ -54,7 +57,7 @@ body {
 jsDelivr経由でCSSを直接読み込むことができます。
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Negxkuniklo/NonnaSansJPEO@v1.0.0/NonnaSansJPEO.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Negxkuniklo/NonnaSansJPEO@v1.1.0/NonnaSansJPEO.css">
 ```
 
 ダウンロードは [Releases ページ](https://github.com/Negxkuniklo/NonnaSansJPEO/releases) からも行えます。
